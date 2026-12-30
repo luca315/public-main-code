@@ -1,6 +1,6 @@
 #EXTM3U
 
-#EXTINF:-1,Wanowwelle
+#EXTINF:-1,WANOWWELLE
 https://wanowwelle.stream.laut.fm/wanowwelle
 
 #EXTINF:-1,I LOVE RADIO
@@ -18,16 +18,16 @@ https://play.ilovemusic.de/ilm_ilovechillhop/
 #EXTINF:-1,I LOVE X-Mas
 https://www.ilovemusic.de/ilovexmas.m3u
 
-#EXTINF:-1,SUNSHINE LIVE - Festival
+#EXTINF:-1,SUNSHINE LIVE - FESTIVAL
 https://stream.sunshine-live.de/festival/mp3-192/stream.sunshine-live.de/
 
-#EXTINF:-1,SUNSHINE LIVE - I Am Raving
+#EXTINF:-1,SUNSHINE LIVE - I AM RAVING
 https://stream.sunshine-live.de/iamraving/mp3-192/stream.sunshine-live.de/
 
-#EXTINF:-1,Ostseewelle Region Ost
+#EXTINF:-1,OSTSEEWELLE REGION OST  
 https://ostseewelle.stream30.radiohost.de/ostseewelle-ost_mp3-192
 
-#EXTINF:-1,NDR Info
+#EXTINF:-1,NDR INFO
 https://icecast.ndr.de/ndr/ndrinfo/live/mp3/128/stream.mp3
 
 #EXTINF:-1,NDR1 MV HRO
