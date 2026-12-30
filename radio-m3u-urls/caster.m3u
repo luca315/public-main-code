@@ -1,5 +1,8 @@
 #EXTM3U
 
+#EXTINF:-1,Wanowwelle
+https://wanowwelle.stream.laut.fm/wanowwelle
+
 #EXTINF:-1,I LOVE RADIO
 https://play.ilovemusic.de/ilm_iloveradio/
 
